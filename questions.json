@@ -1,0 +1,230 @@
+{
+  "heading": "G3_Understanding the “Types of Sentences”(MCQs)",
+  "topics": [
+    {
+      "heading": "Understanding the “Types of Sentences”",
+      "questions": [
+ 
+
+  {
+    "questionNo": 1,
+    "question": "Which of these is a declarative sentence?",
+    "options": [
+      { "text": "Can you close the window?" },
+      { "text": "The sun is shining brightly." },
+      { "text": "Please turn off the light." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What type of sentence is this: \"Did you finish your homework?\"",
+    "options": [
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" },
+      { "text": "Imperative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which sentence is exclamatory?",
+    "options": [
+      { "text": "I love ice cream!" },
+      { "text": "Can I have some ice cream?" },
+      { "text": "Please give me ice cream." },
+      { "text": "None of the above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "What type of sentence is this: \"Please clean your room.\"",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence is a declarative sentence?",
+    "options": [
+      { "text": "What time does the movie start?" },
+      { "text": "I can't wait for the weekend!" },
+      { "text": "The library closes at 5 PM." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "What does an interrogative sentence end with?",
+    "options": [
+      { "text": "(?)" },
+      { "text": "(!)" },
+      { "text": "(,)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which of the following is an imperative sentence?",
+    "options": [
+      { "text": "Please be quiet during the movie." },
+      { "text": "Where is my pencil?" },
+      { "text": "I like your new shoes." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "What kind of sentence is this: \"She is the fastest runner in the class.\"",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "A declarative sentence always ends with a question mark (?).",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "\"Can you pass me the salt?\" is an imperative sentence.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Exclamatory sentences express strong feelings and end with an exclamation mark.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "\"She lives in New York\" is an interrogative sentence.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "\"Stop talking!\" is an example of an exclamatory sentence.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Declarative sentences can express commands or requests.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "\"Wow, that's a big surprise!\" is an example of a(n) ______ sentence.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "______ sentences often end with a question mark.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "\"She is reading a book\" is a/an ______ sentence.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "\"What time is the movie?\" is an example of a(n) ______ sentence.",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which sentence is a command?",
+    "options": [
+      { "text": "I finished my homework." },
+      { "text": "Where is your book?" },
+      { "text": "Close the door, please." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "What kind of sentence is \"Please sit down quietly\"?",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Interrogative" },
+      { "text": "Imperative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word attentive mean?",
+    "options": [
+      { "text": "Sleeping during class" },
+      { "text": "Paying close attention and listening carefully" },
+      { "text": "Talking loudly while others speak" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What is a souvenir?",
+    "options": [
+      { "text": "A special food you eat at a picnic" },
+      { "text": "Something you keep to remember a place or event" },
+      { "text": "A type of map for tourists" }
+    ],
+    "answer": 1
+  }
+
+
+]
+
+    }
+  ]
+}
